@@ -1,0 +1,53 @@
+twin: SIDE=128 STEPS=4096 HEATERS=2 TARGET=0.25
+genome: 28 bits, 7 per coordinate
+training sizes: [32, 64, 128, 256], validation: 64, population: 32
+one call to the twin costs 0.84 seconds on this machine
+
+=== What this run is about to cost ===
+phase A, 3 runs of 128 calls to the twin: about 5 minutes
+the measurements, 320 calls to the twin: about 4 minutes
+phases B, C and D, all on surrogates: about 3 minutes
+total the first time: about 13 minutes
+Both expensive parts are written to disk as they finish, so running
+this program a second time reads them back and takes three minutes.
+
+=== Phase A. Searching directly on the digital twin ===
+run 0: best fitness -0.182699, 128 evaluations, 45.3 seconds, read from phase_a.json
+run 1: best fitness -0.182346, 128 evaluations, 44.0 seconds, read from phase_a.json
+run 2: best fitness -0.181358, 128 evaluations, 48.4 seconds, read from phase_a.json
+mean -0.182134, range -0.182699 to -0.181358
+
+=== The measurements, taken once ===
+read 320 measurements from samples.csv, no calls to the twin needed
+
+=== Phase B. One surrogate, one search ===
+validation error 0.005658, built in 216.9 seconds using 0.2 MB
+2048 evaluations on the surrogate took 31.62 seconds
+the surrogate promised -0.184796, the twin says -0.186403, gap 0.001607
+
+=== Phase C. Surrogates of different quality ===
+ 32 samples,   16 trees: error 0.009650, built in 27.3 s, 0.1 MB
+ 32 samples,   64 trees: error 0.009261, built in 28.2 s, 0.1 MB
+ 32 samples,  256 trees: error 0.009132, built in 32.3 s, 0.3 MB
+ 64 samples,   16 trees: error 0.008952, built in 54.2 s, 0.1 MB
+ 64 samples,   64 trees: error 0.008127, built in 55.1 s, 0.1 MB
+ 64 samples,  256 trees: error 0.008081, built in 59.1 s, 0.3 MB
+128 samples,   16 trees: error 0.006962, built in 108.2 s, 0.1 MB
+128 samples,   64 trees: error 0.006519, built in 109.2 s, 0.1 MB
+128 samples,  256 trees: error 0.006475, built in 113.1 s, 0.3 MB
+256 samples,   16 trees: error 0.006090, built in 215.9 s, 0.1 MB
+256 samples,   64 trees: error 0.005658, built in 217.0 s, 0.1 MB
+256 samples,  256 trees: error 0.005614, built in 221.1 s, 0.3 MB
+registry written to registry.csv with 12 versions
+
+=== Phase D. Random search against the genetic algorithm ===
+30 runs of each algorithm, 256 evaluations each, same for both
+random: mean -0.185555, standard deviation 0.000921
+ssga: mean -0.184383, standard deviation 0.000523
+random, Shapiro-Wilk p-value 0.3596
+ssga, Shapiro-Wilk p-value 0.1005
+comparison with Welch t, p-value 3.34e-07
+below 0.05: True
+below 0.01: True
+
+Done. Copy this whole output into execution.txt
