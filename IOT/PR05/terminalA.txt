@@ -1,0 +1,882 @@
+javierub@DESKTOP-CHBPSS9$ mosquitto -v
+1795033139: mosquitto version 2.0.11 starting
+1795033139: Using default config.
+1795033139: Starting in local only mode. Connections will only be possible from clients running on this machine.
+1795033139: Create a configuration file which defines a listener to allow remote access.
+1795033139: For more details see https://mosquitto.org/documentation/authentication-methods/
+1795033139: Opening ipv4 listen socket on port 1883.
+1795033139: Opening ipv6 listen socket on port 1883.
+1795033139: mosquitto version 2.0.11 running
+1795033268: New connection from 127.0.0.1:50232 on port 1883.
+1795033268: New client connected from 127.0.0.1:50232 as auto-A502891D-8B60-C8FF-D066-B049D5523B5F (p2, c1, k60).
+1795033268: No will message specified.
+1795033268: Sending CONNACK to auto-A502891D-8B60-C8FF-D066-B049D5523B5F (0, 0)
+1795033268: Received SUBSCRIBE from auto-A502891D-8B60-C8FF-D066-B049D5523B5F
+1795033268:     building/floor2/valve/03 (QoS 0)
+1795033268: auto-A502891D-8B60-C8FF-D066-B049D5523B5F 0 building/floor2/valve/03
+1795033268: Sending SUBACK to auto-A502891D-8B60-C8FF-D066-B049D5523B5F
+1795033273: New connection from 127.0.0.1:50240 on port 1883.
+1795033273: New client connected from 127.0.0.1:50240 as auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (p2, c1, k60).
+1795033273: No will message specified.
+1795033273: Sending CONNACK to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (0, 0)
+1795033273: Received SUBSCRIBE from auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1
+1795033273:     building/floor2/temp/07 (QoS 0)
+1795033273: auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 0 building/floor2/temp/07
+1795033273: Sending SUBACK to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1
+1795033287: New connection from 127.0.0.1:50970 on port 1883.
+1795033287: New client connected from 127.0.0.1:50970 as auto-12015553-57A8-BFEF-081A-123B7EFCF1EE (p2, c1, k60).
+1795033287: No will message specified.
+1795033287: Sending CONNACK to auto-12015553-57A8-BFEF-081A-123B7EFCF1EE (0, 0)
+1795033287: Received PUBLISH from auto-12015553-57A8-BFEF-081A-123B7EFCF1EE (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033287: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033287: Received DISCONNECT from auto-12015553-57A8-BFEF-081A-123B7EFCF1EE
+1795033287: Client auto-12015553-57A8-BFEF-081A-123B7EFCF1EE disconnected.
+1795033288: New connection from 127.0.0.1:50980 on port 1883.
+1795033288: New client connected from 127.0.0.1:50980 as auto-1D531B44-0E48-E9EE-357D-D95E46C420F5 (p2, c1, k60).
+1795033288: No will message specified.
+1795033288: Sending CONNACK to auto-1D531B44-0E48-E9EE-357D-D95E46C420F5 (0, 0)
+1795033288: Received PUBLISH from auto-1D531B44-0E48-E9EE-357D-D95E46C420F5 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033288: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033288: Received DISCONNECT from auto-1D531B44-0E48-E9EE-357D-D95E46C420F5
+1795033288: Client auto-1D531B44-0E48-E9EE-357D-D95E46C420F5 disconnected.
+1795033289: New connection from 127.0.0.1:50988 on port 1883.
+1795033289: New client connected from 127.0.0.1:50988 as auto-1F7415B9-3F8B-2550-F95D-0B3E50CFEEBF (p2, c1, k60).
+1795033289: No will message specified.
+1795033289: Sending CONNACK to auto-1F7415B9-3F8B-2550-F95D-0B3E50CFEEBF (0, 0)
+1795033289: Received PUBLISH from auto-1F7415B9-3F8B-2550-F95D-0B3E50CFEEBF (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033289: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033289: Received DISCONNECT from auto-1F7415B9-3F8B-2550-F95D-0B3E50CFEEBF
+1795033289: Client auto-1F7415B9-3F8B-2550-F95D-0B3E50CFEEBF disconnected.
+1795033290: New connection from 127.0.0.1:51000 on port 1883.
+1795033290: New client connected from 127.0.0.1:51000 as auto-E5C81059-D1A2-A150-0051-25C7B28A9FBA (p2, c1, k60).
+1795033290: No will message specified.
+1795033290: Sending CONNACK to auto-E5C81059-D1A2-A150-0051-25C7B28A9FBA (0, 0)
+1795033290: Received PUBLISH from auto-E5C81059-D1A2-A150-0051-25C7B28A9FBA (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033290: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033290: Received DISCONNECT from auto-E5C81059-D1A2-A150-0051-25C7B28A9FBA
+1795033290: Client auto-E5C81059-D1A2-A150-0051-25C7B28A9FBA disconnected.
+1795033291: New connection from 127.0.0.1:51008 on port 1883.
+1795033291: New client connected from 127.0.0.1:51008 as auto-2A211EC1-9AFF-404E-9D65-A0A837AB1481 (p2, c1, k60).
+1795033291: No will message specified.
+1795033291: Sending CONNACK to auto-2A211EC1-9AFF-404E-9D65-A0A837AB1481 (0, 0)
+1795033291: Received PUBLISH from auto-2A211EC1-9AFF-404E-9D65-A0A837AB1481 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033291: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033291: Received DISCONNECT from auto-2A211EC1-9AFF-404E-9D65-A0A837AB1481
+1795033291: Client auto-2A211EC1-9AFF-404E-9D65-A0A837AB1481 disconnected.
+1795033292: New connection from 127.0.0.1:51016 on port 1883.
+1795033292: New client connected from 127.0.0.1:51016 as auto-C87E7D15-FD8A-3678-FDB7-409CF90A4640 (p2, c1, k60).
+1795033292: No will message specified.
+1795033292: Sending CONNACK to auto-C87E7D15-FD8A-3678-FDB7-409CF90A4640 (0, 0)
+1795033292: Received PUBLISH from auto-C87E7D15-FD8A-3678-FDB7-409CF90A4640 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033292: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033292: Received DISCONNECT from auto-C87E7D15-FD8A-3678-FDB7-409CF90A4640
+1795033292: Client auto-C87E7D15-FD8A-3678-FDB7-409CF90A4640 disconnected.
+1795033293: New connection from 127.0.0.1:51024 on port 1883.
+1795033293: New client connected from 127.0.0.1:51024 as auto-D73C4E36-2713-9838-8C8C-0BDCF5ABCF08 (p2, c1, k60).
+1795033293: No will message specified.
+1795033293: Sending CONNACK to auto-D73C4E36-2713-9838-8C8C-0BDCF5ABCF08 (0, 0)
+1795033293: Received PUBLISH from auto-D73C4E36-2713-9838-8C8C-0BDCF5ABCF08 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033293: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033293: Received DISCONNECT from auto-D73C4E36-2713-9838-8C8C-0BDCF5ABCF08
+1795033293: Client auto-D73C4E36-2713-9838-8C8C-0BDCF5ABCF08 disconnected.
+1795033294: New connection from 127.0.0.1:35904 on port 1883.
+1795033294: New client connected from 127.0.0.1:35904 as auto-13E6D19E-1167-9BA9-2E72-2D532BFD2FA6 (p2, c1, k60).
+1795033294: No will message specified.
+1795033294: Sending CONNACK to auto-13E6D19E-1167-9BA9-2E72-2D532BFD2FA6 (0, 0)
+1795033294: Received PUBLISH from auto-13E6D19E-1167-9BA9-2E72-2D532BFD2FA6 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033294: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033294: Received DISCONNECT from auto-13E6D19E-1167-9BA9-2E72-2D532BFD2FA6
+1795033294: Client auto-13E6D19E-1167-9BA9-2E72-2D532BFD2FA6 disconnected.
+1795033295: New connection from 127.0.0.1:35906 on port 1883.
+1795033295: New client connected from 127.0.0.1:35906 as auto-EA94876E-D2F2-3FBF-BACD-B2B1099AA467 (p2, c1, k60).
+1795033295: No will message specified.
+1795033295: Sending CONNACK to auto-EA94876E-D2F2-3FBF-BACD-B2B1099AA467 (0, 0)
+1795033295: Received PUBLISH from auto-EA94876E-D2F2-3FBF-BACD-B2B1099AA467 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033295: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033295: Received DISCONNECT from auto-EA94876E-D2F2-3FBF-BACD-B2B1099AA467
+1795033295: Client auto-EA94876E-D2F2-3FBF-BACD-B2B1099AA467 disconnected.
+1795033296: New connection from 127.0.0.1:35920 on port 1883.
+1795033296: New client connected from 127.0.0.1:35920 as auto-AECA03D6-C279-ED9A-744B-4D028F665186 (p2, c1, k60).
+1795033296: No will message specified.
+1795033296: Sending CONNACK to auto-AECA03D6-C279-ED9A-744B-4D028F665186 (0, 0)
+1795033296: Received PUBLISH from auto-AECA03D6-C279-ED9A-744B-4D028F665186 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033296: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033296: Received DISCONNECT from auto-AECA03D6-C279-ED9A-744B-4D028F665186
+1795033296: Client auto-AECA03D6-C279-ED9A-744B-4D028F665186 disconnected.
+1795033297: New connection from 127.0.0.1:35932 on port 1883.
+1795033297: New client connected from 127.0.0.1:35932 as auto-7FF6FD69-F2E3-51FE-78F6-A6F2791D60DF (p2, c1, k60).
+1795033297: No will message specified.
+1795033297: Sending CONNACK to auto-7FF6FD69-F2E3-51FE-78F6-A6F2791D60DF (0, 0)
+1795033297: Received PUBLISH from auto-7FF6FD69-F2E3-51FE-78F6-A6F2791D60DF (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033297: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033297: Received DISCONNECT from auto-7FF6FD69-F2E3-51FE-78F6-A6F2791D60DF
+1795033297: Client auto-7FF6FD69-F2E3-51FE-78F6-A6F2791D60DF disconnected.
+1795033298: New connection from 127.0.0.1:35936 on port 1883.
+1795033298: New client connected from 127.0.0.1:35936 as auto-2FAA7DE1-C777-A4DB-E2F7-4212875841F3 (p2, c1, k60).
+1795033298: No will message specified.
+1795033298: Sending CONNACK to auto-2FAA7DE1-C777-A4DB-E2F7-4212875841F3 (0, 0)
+1795033298: Received PUBLISH from auto-2FAA7DE1-C777-A4DB-E2F7-4212875841F3 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033298: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033298: Received DISCONNECT from auto-2FAA7DE1-C777-A4DB-E2F7-4212875841F3
+1795033298: Client auto-2FAA7DE1-C777-A4DB-E2F7-4212875841F3 disconnected.
+1795033298: New connection from 127.0.0.1:35942 on port 1883.
+1795033298: New client connected from 127.0.0.1:35942 as auto-6C8859FF-75E5-E132-5313-69586A87C0AA (p2, c1, k60).
+1795033298: No will message specified.
+1795033298: Sending CONNACK to auto-6C8859FF-75E5-E132-5313-69586A87C0AA (0, 0)
+1795033298: Received PUBLISH from auto-6C8859FF-75E5-E132-5313-69586A87C0AA (d0, q0, r0, m0, 'building/floor2/valve/03', ... (4 bytes))
+1795033298: Sending PUBLISH to auto-A502891D-8B60-C8FF-D066-B049D5523B5F (d0, q0, r0, m0, 'building/floor2/valve/03', ... (4 bytes))
+1795033298: Received DISCONNECT from auto-6C8859FF-75E5-E132-5313-69586A87C0AA
+1795033298: Client auto-6C8859FF-75E5-E132-5313-69586A87C0AA disconnected.
+1795033299: New connection from 127.0.0.1:35950 on port 1883.
+1795033299: New client connected from 127.0.0.1:35950 as auto-2F16A047-F7B9-624A-D3FA-97EC17BB418E (p2, c1, k60).
+1795033299: No will message specified.
+1795033299: Sending CONNACK to auto-2F16A047-F7B9-624A-D3FA-97EC17BB418E (0, 0)
+1795033299: Received PUBLISH from auto-2F16A047-F7B9-624A-D3FA-97EC17BB418E (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033299: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033299: Received DISCONNECT from auto-2F16A047-F7B9-624A-D3FA-97EC17BB418E
+1795033299: Client auto-2F16A047-F7B9-624A-D3FA-97EC17BB418E disconnected.
+1795033300: New connection from 127.0.0.1:35964 on port 1883.
+1795033300: New client connected from 127.0.0.1:35964 as auto-C39EB196-8609-BFB0-195F-8F12F383FC61 (p2, c1, k60).
+1795033300: No will message specified.
+1795033300: Sending CONNACK to auto-C39EB196-8609-BFB0-195F-8F12F383FC61 (0, 0)
+1795033300: Received PUBLISH from auto-C39EB196-8609-BFB0-195F-8F12F383FC61 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033300: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033300: Received DISCONNECT from auto-C39EB196-8609-BFB0-195F-8F12F383FC61
+1795033300: Client auto-C39EB196-8609-BFB0-195F-8F12F383FC61 disconnected.
+1795033301: New connection from 127.0.0.1:35974 on port 1883.
+1795033301: New client connected from 127.0.0.1:35974 as auto-772ECACD-A7BD-72D6-6C45-29508DE6340E (p2, c1, k60).
+1795033301: No will message specified.
+1795033301: Sending CONNACK to auto-772ECACD-A7BD-72D6-6C45-29508DE6340E (0, 0)
+1795033301: Received PUBLISH from auto-772ECACD-A7BD-72D6-6C45-29508DE6340E (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033301: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033301: Received DISCONNECT from auto-772ECACD-A7BD-72D6-6C45-29508DE6340E
+1795033301: Client auto-772ECACD-A7BD-72D6-6C45-29508DE6340E disconnected.
+1795033302: New connection from 127.0.0.1:35978 on port 1883.
+1795033302: New client connected from 127.0.0.1:35978 as auto-E85802DF-D3AE-0C4A-0383-D6057AB7415B (p2, c1, k60).
+1795033302: No will message specified.
+1795033302: Sending CONNACK to auto-E85802DF-D3AE-0C4A-0383-D6057AB7415B (0, 0)
+1795033302: Received PUBLISH from auto-E85802DF-D3AE-0C4A-0383-D6057AB7415B (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033302: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033302: Received DISCONNECT from auto-E85802DF-D3AE-0C4A-0383-D6057AB7415B
+1795033302: Client auto-E85802DF-D3AE-0C4A-0383-D6057AB7415B disconnected.
+1795033304: New connection from 127.0.0.1:35982 on port 1883.
+1795033304: New client connected from 127.0.0.1:35982 as auto-639C3C57-C251-F6AA-ADF3-891E8347B219 (p2, c1, k60).
+1795033304: No will message specified.
+1795033304: Sending CONNACK to auto-639C3C57-C251-F6AA-ADF3-891E8347B219 (0, 0)
+1795033304: Received PUBLISH from auto-639C3C57-C251-F6AA-ADF3-891E8347B219 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033304: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033304: Received DISCONNECT from auto-639C3C57-C251-F6AA-ADF3-891E8347B219
+1795033304: Client auto-639C3C57-C251-F6AA-ADF3-891E8347B219 disconnected.
+1795033305: New connection from 127.0.0.1:60602 on port 1883.
+1795033305: New client connected from 127.0.0.1:60602 as auto-71E8AB52-744D-8F4F-50BD-AB97C4B856C9 (p2, c1, k60).
+1795033305: No will message specified.
+1795033305: Sending CONNACK to auto-71E8AB52-744D-8F4F-50BD-AB97C4B856C9 (0, 0)
+1795033305: Received PUBLISH from auto-71E8AB52-744D-8F4F-50BD-AB97C4B856C9 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033305: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033305: Received DISCONNECT from auto-71E8AB52-744D-8F4F-50BD-AB97C4B856C9
+1795033305: Client auto-71E8AB52-744D-8F4F-50BD-AB97C4B856C9 disconnected.
+1795033306: New connection from 127.0.0.1:60610 on port 1883.
+1795033306: New client connected from 127.0.0.1:60610 as auto-B5AEC66C-9604-37E4-F259-54E90800873A (p2, c1, k60).
+1795033306: No will message specified.
+1795033306: Sending CONNACK to auto-B5AEC66C-9604-37E4-F259-54E90800873A (0, 0)
+1795033306: Received PUBLISH from auto-B5AEC66C-9604-37E4-F259-54E90800873A (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033306: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033306: Received DISCONNECT from auto-B5AEC66C-9604-37E4-F259-54E90800873A
+1795033306: Client auto-B5AEC66C-9604-37E4-F259-54E90800873A disconnected.
+1795033307: New connection from 127.0.0.1:60624 on port 1883.
+1795033307: New client connected from 127.0.0.1:60624 as auto-2A9F6768-1229-A97B-6F42-6315AF6A3303 (p2, c1, k60).
+1795033307: No will message specified.
+1795033307: Sending CONNACK to auto-2A9F6768-1229-A97B-6F42-6315AF6A3303 (0, 0)
+1795033307: Received PUBLISH from auto-2A9F6768-1229-A97B-6F42-6315AF6A3303 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033307: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033307: Received DISCONNECT from auto-2A9F6768-1229-A97B-6F42-6315AF6A3303
+1795033307: Client auto-2A9F6768-1229-A97B-6F42-6315AF6A3303 disconnected.
+1795033308: New connection from 127.0.0.1:60636 on port 1883.
+1795033308: New client connected from 127.0.0.1:60636 as auto-9BABE321-86F5-1BC1-0656-5B57403DB07E (p2, c1, k60).
+1795033308: No will message specified.
+1795033308: Sending CONNACK to auto-9BABE321-86F5-1BC1-0656-5B57403DB07E (0, 0)
+1795033308: Received PUBLISH from auto-9BABE321-86F5-1BC1-0656-5B57403DB07E (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033308: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033308: Received DISCONNECT from auto-9BABE321-86F5-1BC1-0656-5B57403DB07E
+1795033308: Client auto-9BABE321-86F5-1BC1-0656-5B57403DB07E disconnected.
+1795033309: New connection from 127.0.0.1:60652 on port 1883.
+1795033309: New client connected from 127.0.0.1:60652 as auto-DFD596C7-02CD-C31C-A1F1-E4D956A8E354 (p2, c1, k60).
+1795033309: No will message specified.
+1795033309: Sending CONNACK to auto-DFD596C7-02CD-C31C-A1F1-E4D956A8E354 (0, 0)
+1795033309: Received PUBLISH from auto-DFD596C7-02CD-C31C-A1F1-E4D956A8E354 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033309: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033309: Received DISCONNECT from auto-DFD596C7-02CD-C31C-A1F1-E4D956A8E354
+1795033309: Client auto-DFD596C7-02CD-C31C-A1F1-E4D956A8E354 disconnected.
+1795033310: New connection from 127.0.0.1:60666 on port 1883.
+1795033310: New client connected from 127.0.0.1:60666 as auto-F138BD0B-6E53-31AC-9836-BC8067D88545 (p2, c1, k60).
+1795033310: No will message specified.
+1795033310: Sending CONNACK to auto-F138BD0B-6E53-31AC-9836-BC8067D88545 (0, 0)
+1795033310: Received PUBLISH from auto-F138BD0B-6E53-31AC-9836-BC8067D88545 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033310: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033310: Received DISCONNECT from auto-F138BD0B-6E53-31AC-9836-BC8067D88545
+1795033310: Client auto-F138BD0B-6E53-31AC-9836-BC8067D88545 disconnected.
+1795033311: New connection from 127.0.0.1:60672 on port 1883.
+1795033311: New client connected from 127.0.0.1:60672 as auto-FBBF23C5-2833-7B40-5D5C-784A036AF5B5 (p2, c1, k60).
+1795033311: No will message specified.
+1795033311: Sending CONNACK to auto-FBBF23C5-2833-7B40-5D5C-784A036AF5B5 (0, 0)
+1795033311: Received PUBLISH from auto-FBBF23C5-2833-7B40-5D5C-784A036AF5B5 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033311: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033311: Received DISCONNECT from auto-FBBF23C5-2833-7B40-5D5C-784A036AF5B5
+1795033311: Client auto-FBBF23C5-2833-7B40-5D5C-784A036AF5B5 disconnected.
+1795033312: New connection from 127.0.0.1:60684 on port 1883.
+1795033312: New client connected from 127.0.0.1:60684 as auto-2008EB59-129B-509C-42EF-459C23E237DB (p2, c1, k60).
+1795033312: No will message specified.
+1795033312: Sending CONNACK to auto-2008EB59-129B-509C-42EF-459C23E237DB (0, 0)
+1795033312: Received PUBLISH from auto-2008EB59-129B-509C-42EF-459C23E237DB (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033312: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033312: Received DISCONNECT from auto-2008EB59-129B-509C-42EF-459C23E237DB
+1795033312: Client auto-2008EB59-129B-509C-42EF-459C23E237DB disconnected.
+1795033313: New connection from 127.0.0.1:60686 on port 1883.
+1795033313: New client connected from 127.0.0.1:60686 as auto-58CD9ECA-8563-CE66-89E6-0DF9BEBDE0BB (p2, c1, k60).
+1795033313: No will message specified.
+1795033313: Sending CONNACK to auto-58CD9ECA-8563-CE66-89E6-0DF9BEBDE0BB (0, 0)
+1795033313: Received PUBLISH from auto-58CD9ECA-8563-CE66-89E6-0DF9BEBDE0BB (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033313: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033313: Received DISCONNECT from auto-58CD9ECA-8563-CE66-89E6-0DF9BEBDE0BB
+1795033313: Client auto-58CD9ECA-8563-CE66-89E6-0DF9BEBDE0BB disconnected.
+1795033314: New connection from 127.0.0.1:60688 on port 1883.
+1795033314: New client connected from 127.0.0.1:60688 as auto-CBF17287-4B43-56B6-4A06-03135EF3BF08 (p2, c1, k60).
+1795033314: No will message specified.
+1795033314: Sending CONNACK to auto-CBF17287-4B43-56B6-4A06-03135EF3BF08 (0, 0)
+1795033314: Received PUBLISH from auto-CBF17287-4B43-56B6-4A06-03135EF3BF08 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033314: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033314: Received DISCONNECT from auto-CBF17287-4B43-56B6-4A06-03135EF3BF08
+1795033314: Client auto-CBF17287-4B43-56B6-4A06-03135EF3BF08 disconnected.
+1795033315: New connection from 127.0.0.1:58614 on port 1883.
+1795033315: New client connected from 127.0.0.1:58614 as auto-B6584D5B-C41C-F546-E643-95A93A16E81A (p2, c1, k60).
+1795033315: No will message specified.
+1795033315: Sending CONNACK to auto-B6584D5B-C41C-F546-E643-95A93A16E81A (0, 0)
+1795033315: Received PUBLISH from auto-B6584D5B-C41C-F546-E643-95A93A16E81A (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033315: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033315: Received DISCONNECT from auto-B6584D5B-C41C-F546-E643-95A93A16E81A
+1795033315: Client auto-B6584D5B-C41C-F546-E643-95A93A16E81A disconnected.
+1795033316: New connection from 127.0.0.1:58620 on port 1883.
+1795033316: New client connected from 127.0.0.1:58620 as auto-4FBCEA3D-AB6E-6F3F-7034-BADE649CB165 (p2, c1, k60).
+1795033316: No will message specified.
+1795033316: Sending CONNACK to auto-4FBCEA3D-AB6E-6F3F-7034-BADE649CB165 (0, 0)
+1795033316: Received PUBLISH from auto-4FBCEA3D-AB6E-6F3F-7034-BADE649CB165 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033316: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033316: Received DISCONNECT from auto-4FBCEA3D-AB6E-6F3F-7034-BADE649CB165
+1795033316: Client auto-4FBCEA3D-AB6E-6F3F-7034-BADE649CB165 disconnected.
+1795033317: New connection from 127.0.0.1:58622 on port 1883.
+1795033317: New client connected from 127.0.0.1:58622 as auto-81F3F2C4-2909-B1C6-C2F7-9DC9703133E9 (p2, c1, k60).
+1795033317: No will message specified.
+1795033317: Sending CONNACK to auto-81F3F2C4-2909-B1C6-C2F7-9DC9703133E9 (0, 0)
+1795033317: Received PUBLISH from auto-81F3F2C4-2909-B1C6-C2F7-9DC9703133E9 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033317: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033317: Received DISCONNECT from auto-81F3F2C4-2909-B1C6-C2F7-9DC9703133E9
+1795033317: Client auto-81F3F2C4-2909-B1C6-C2F7-9DC9703133E9 disconnected.
+1795033318: New connection from 127.0.0.1:58638 on port 1883.
+1795033318: New client connected from 127.0.0.1:58638 as auto-E93379FA-78B3-CFA2-1744-7F9CEFFA5006 (p2, c1, k60).
+1795033318: No will message specified.
+1795033318: Sending CONNACK to auto-E93379FA-78B3-CFA2-1744-7F9CEFFA5006 (0, 0)
+1795033318: Received PUBLISH from auto-E93379FA-78B3-CFA2-1744-7F9CEFFA5006 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033318: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033318: Received DISCONNECT from auto-E93379FA-78B3-CFA2-1744-7F9CEFFA5006
+1795033318: Client auto-E93379FA-78B3-CFA2-1744-7F9CEFFA5006 disconnected.
+1795033318: New connection from 127.0.0.1:58652 on port 1883.
+1795033318: New client connected from 127.0.0.1:58652 as auto-9FBF8793-933A-C819-BB90-EF346DF84B9D (p2, c1, k60).
+1795033318: No will message specified.
+1795033318: Sending CONNACK to auto-9FBF8793-933A-C819-BB90-EF346DF84B9D (0, 0)
+1795033318: Received PUBLISH from auto-9FBF8793-933A-C819-BB90-EF346DF84B9D (d0, q0, r0, m0, 'building/floor2/valve/03', ... (5 bytes))
+1795033318: Sending PUBLISH to auto-A502891D-8B60-C8FF-D066-B049D5523B5F (d0, q0, r0, m0, 'building/floor2/valve/03', ... (5 bytes))
+1795033318: Received DISCONNECT from auto-9FBF8793-933A-C819-BB90-EF346DF84B9D
+1795033318: Client auto-9FBF8793-933A-C819-BB90-EF346DF84B9D disconnected.
+1795033319: New connection from 127.0.0.1:58660 on port 1883.
+1795033319: New client connected from 127.0.0.1:58660 as auto-52469C40-DAEC-591E-A8D5-5630A9945498 (p2, c1, k60).
+1795033319: No will message specified.
+1795033319: Sending CONNACK to auto-52469C40-DAEC-591E-A8D5-5630A9945498 (0, 0)
+1795033319: Received PUBLISH from auto-52469C40-DAEC-591E-A8D5-5630A9945498 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033319: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033319: Received DISCONNECT from auto-52469C40-DAEC-591E-A8D5-5630A9945498
+1795033319: Client auto-52469C40-DAEC-591E-A8D5-5630A9945498 disconnected.
+1795033320: New connection from 127.0.0.1:58676 on port 1883.
+1795033320: New client connected from 127.0.0.1:58676 as auto-1967F53A-DC60-B303-8B4D-0C1F8CD7FBBB (p2, c1, k60).
+1795033320: No will message specified.
+1795033320: Sending CONNACK to auto-1967F53A-DC60-B303-8B4D-0C1F8CD7FBBB (0, 0)
+1795033320: Received PUBLISH from auto-1967F53A-DC60-B303-8B4D-0C1F8CD7FBBB (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033320: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033320: Received DISCONNECT from auto-1967F53A-DC60-B303-8B4D-0C1F8CD7FBBB
+1795033320: Client auto-1967F53A-DC60-B303-8B4D-0C1F8CD7FBBB disconnected.
+1795033321: New connection from 127.0.0.1:58688 on port 1883.
+1795033321: New client connected from 127.0.0.1:58688 as auto-C20304DE-EF7A-9219-31F7-39D0AAF9941A (p2, c1, k60).
+1795033321: No will message specified.
+1795033321: Sending CONNACK to auto-C20304DE-EF7A-9219-31F7-39D0AAF9941A (0, 0)
+1795033321: Received PUBLISH from auto-C20304DE-EF7A-9219-31F7-39D0AAF9941A (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033321: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033321: Received DISCONNECT from auto-C20304DE-EF7A-9219-31F7-39D0AAF9941A
+1795033321: Client auto-C20304DE-EF7A-9219-31F7-39D0AAF9941A disconnected.
+1795033322: New connection from 127.0.0.1:58698 on port 1883.
+1795033322: New client connected from 127.0.0.1:58698 as auto-E22019B9-CEC1-A176-80F6-509A10F85538 (p2, c1, k60).
+1795033322: No will message specified.
+1795033322: Sending CONNACK to auto-E22019B9-CEC1-A176-80F6-509A10F85538 (0, 0)
+1795033322: Received PUBLISH from auto-E22019B9-CEC1-A176-80F6-509A10F85538 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033322: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033322: Received DISCONNECT from auto-E22019B9-CEC1-A176-80F6-509A10F85538
+1795033322: Client auto-E22019B9-CEC1-A176-80F6-509A10F85538 disconnected.
+1795033323: New connection from 127.0.0.1:58700 on port 1883.
+1795033323: New client connected from 127.0.0.1:58700 as auto-436F5608-40A1-D918-E38F-0BE175ABAB9A (p2, c1, k60).
+1795033323: No will message specified.
+1795033323: Sending CONNACK to auto-436F5608-40A1-D918-E38F-0BE175ABAB9A (0, 0)
+1795033323: Received PUBLISH from auto-436F5608-40A1-D918-E38F-0BE175ABAB9A (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033323: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033323: Received DISCONNECT from auto-436F5608-40A1-D918-E38F-0BE175ABAB9A
+1795033323: Client auto-436F5608-40A1-D918-E38F-0BE175ABAB9A disconnected.
+1795033324: New connection from 127.0.0.1:58708 on port 1883.
+1795033324: New client connected from 127.0.0.1:58708 as auto-A3BE9C22-9AA4-587B-5401-09A078B72362 (p2, c1, k60).
+1795033324: No will message specified.
+1795033324: Sending CONNACK to auto-A3BE9C22-9AA4-587B-5401-09A078B72362 (0, 0)
+1795033324: Received PUBLISH from auto-A3BE9C22-9AA4-587B-5401-09A078B72362 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033324: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033324: Received DISCONNECT from auto-A3BE9C22-9AA4-587B-5401-09A078B72362
+1795033324: Client auto-A3BE9C22-9AA4-587B-5401-09A078B72362 disconnected.
+1795033325: New connection from 127.0.0.1:53878 on port 1883.
+1795033325: New client connected from 127.0.0.1:53878 as auto-0008EAB1-E405-96B0-CEA1-87B881125517 (p2, c1, k60).
+1795033325: No will message specified.
+1795033325: Sending CONNACK to auto-0008EAB1-E405-96B0-CEA1-87B881125517 (0, 0)
+1795033325: Received PUBLISH from auto-0008EAB1-E405-96B0-CEA1-87B881125517 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033325: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033325: Received DISCONNECT from auto-0008EAB1-E405-96B0-CEA1-87B881125517
+1795033325: Client auto-0008EAB1-E405-96B0-CEA1-87B881125517 disconnected.
+1795033326: New connection from 127.0.0.1:53894 on port 1883.
+1795033326: New client connected from 127.0.0.1:53894 as auto-A9EAD7DB-B9EE-CFF1-47B0-C1340554D49F (p2, c1, k60).
+1795033326: No will message specified.
+1795033326: Sending CONNACK to auto-A9EAD7DB-B9EE-CFF1-47B0-C1340554D49F (0, 0)
+1795033326: Received PUBLISH from auto-A9EAD7DB-B9EE-CFF1-47B0-C1340554D49F (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033326: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033326: Received DISCONNECT from auto-A9EAD7DB-B9EE-CFF1-47B0-C1340554D49F
+1795033326: Client auto-A9EAD7DB-B9EE-CFF1-47B0-C1340554D49F disconnected.
+1795033327: New connection from 127.0.0.1:53896 on port 1883.
+1795033327: New client connected from 127.0.0.1:53896 as auto-2028244A-04FD-7917-C2AC-20A7230BCDBF (p2, c1, k60).
+1795033327: No will message specified.
+1795033327: Sending CONNACK to auto-2028244A-04FD-7917-C2AC-20A7230BCDBF (0, 0)
+1795033327: Received PUBLISH from auto-2028244A-04FD-7917-C2AC-20A7230BCDBF (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033327: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033327: Received DISCONNECT from auto-2028244A-04FD-7917-C2AC-20A7230BCDBF
+1795033327: Client auto-2028244A-04FD-7917-C2AC-20A7230BCDBF disconnected.
+1795033328: Received PINGREQ from auto-A502891D-8B60-C8FF-D066-B049D5523B5F
+1795033328: Sending PINGRESP to auto-A502891D-8B60-C8FF-D066-B049D5523B5F
+1795033328: New connection from 127.0.0.1:53912 on port 1883.
+1795033328: New client connected from 127.0.0.1:53912 as auto-CE3F1B78-9BEE-4B36-B1EE-275FA01E52DF (p2, c1, k60).
+1795033328: No will message specified.
+1795033328: Sending CONNACK to auto-CE3F1B78-9BEE-4B36-B1EE-275FA01E52DF (0, 0)
+1795033328: Received PUBLISH from auto-CE3F1B78-9BEE-4B36-B1EE-275FA01E52DF (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033328: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033328: Received DISCONNECT from auto-CE3F1B78-9BEE-4B36-B1EE-275FA01E52DF
+1795033328: Client auto-CE3F1B78-9BEE-4B36-B1EE-275FA01E52DF disconnected.
+1795033329: New connection from 127.0.0.1:53926 on port 1883.
+1795033329: New client connected from 127.0.0.1:53926 as auto-1E279339-F93C-453F-11A3-5987621A902B (p2, c1, k60).
+1795033329: No will message specified.
+1795033329: Sending CONNACK to auto-1E279339-F93C-453F-11A3-5987621A902B (0, 0)
+1795033329: Received PUBLISH from auto-1E279339-F93C-453F-11A3-5987621A902B (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033329: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033329: Received DISCONNECT from auto-1E279339-F93C-453F-11A3-5987621A902B
+1795033329: Client auto-1E279339-F93C-453F-11A3-5987621A902B disconnected.
+1795033330: New connection from 127.0.0.1:53930 on port 1883.
+1795033330: New client connected from 127.0.0.1:53930 as auto-9BDA562B-B3E1-90FD-803A-D0DBAD499C87 (p2, c1, k60).
+1795033330: No will message specified.
+1795033330: Sending CONNACK to auto-9BDA562B-B3E1-90FD-803A-D0DBAD499C87 (0, 0)
+1795033330: Received PUBLISH from auto-9BDA562B-B3E1-90FD-803A-D0DBAD499C87 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033330: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033330: Received DISCONNECT from auto-9BDA562B-B3E1-90FD-803A-D0DBAD499C87
+1795033330: Client auto-9BDA562B-B3E1-90FD-803A-D0DBAD499C87 disconnected.
+1795033331: New connection from 127.0.0.1:53942 on port 1883.
+1795033331: New client connected from 127.0.0.1:53942 as auto-84FF5A22-12D4-A4A2-A2E4-CA12FAACCBFD (p2, c1, k60).
+1795033331: No will message specified.
+1795033331: Sending CONNACK to auto-84FF5A22-12D4-A4A2-A2E4-CA12FAACCBFD (0, 0)
+1795033331: Received PUBLISH from auto-84FF5A22-12D4-A4A2-A2E4-CA12FAACCBFD (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033331: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033331: Received DISCONNECT from auto-84FF5A22-12D4-A4A2-A2E4-CA12FAACCBFD
+1795033331: Client auto-84FF5A22-12D4-A4A2-A2E4-CA12FAACCBFD disconnected.
+1795033332: New connection from 127.0.0.1:53946 on port 1883.
+1795033332: New client connected from 127.0.0.1:53946 as auto-ED84E908-0686-C027-F461-A82E52F9DD78 (p2, c1, k60).
+1795033332: No will message specified.
+1795033332: Sending CONNACK to auto-ED84E908-0686-C027-F461-A82E52F9DD78 (0, 0)
+1795033332: Received PUBLISH from auto-ED84E908-0686-C027-F461-A82E52F9DD78 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033332: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033332: Received DISCONNECT from auto-ED84E908-0686-C027-F461-A82E52F9DD78
+1795033332: Client auto-ED84E908-0686-C027-F461-A82E52F9DD78 disconnected.
+1795033333: New connection from 127.0.0.1:53952 on port 1883.
+1795033333: New client connected from 127.0.0.1:53952 as auto-C48B4ADF-C1B3-4B8F-36AE-309F9F54ED46 (p2, c1, k60).
+1795033333: No will message specified.
+1795033333: Sending CONNACK to auto-C48B4ADF-C1B3-4B8F-36AE-309F9F54ED46 (0, 0)
+1795033333: Received PUBLISH from auto-C48B4ADF-C1B3-4B8F-36AE-309F9F54ED46 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033333: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033333: Received DISCONNECT from auto-C48B4ADF-C1B3-4B8F-36AE-309F9F54ED46
+1795033333: Client auto-C48B4ADF-C1B3-4B8F-36AE-309F9F54ED46 disconnected.
+1795033334: Received PINGREQ from auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1
+1795033334: Sending PINGRESP to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1
+1795033334: New connection from 127.0.0.1:53968 on port 1883.
+1795033334: New client connected from 127.0.0.1:53968 as auto-0BB84C0A-EF05-39D8-CC17-CB51A92F0434 (p2, c1, k60).
+1795033334: No will message specified.
+1795033334: Sending CONNACK to auto-0BB84C0A-EF05-39D8-CC17-CB51A92F0434 (0, 0)
+1795033334: Received PUBLISH from auto-0BB84C0A-EF05-39D8-CC17-CB51A92F0434 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033334: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033334: Received DISCONNECT from auto-0BB84C0A-EF05-39D8-CC17-CB51A92F0434
+1795033334: Client auto-0BB84C0A-EF05-39D8-CC17-CB51A92F0434 disconnected.
+1795033335: New connection from 127.0.0.1:44660 on port 1883.
+1795033335: New client connected from 127.0.0.1:44660 as auto-5BE88F20-B080-4C29-F62A-311EFAAED442 (p2, c1, k60).
+1795033335: No will message specified.
+1795033335: Sending CONNACK to auto-5BE88F20-B080-4C29-F62A-311EFAAED442 (0, 0)
+1795033335: Received PUBLISH from auto-5BE88F20-B080-4C29-F62A-311EFAAED442 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033335: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033335: Received DISCONNECT from auto-5BE88F20-B080-4C29-F62A-311EFAAED442
+1795033335: Client auto-5BE88F20-B080-4C29-F62A-311EFAAED442 disconnected.
+1795033336: New connection from 127.0.0.1:44672 on port 1883.
+1795033336: New client connected from 127.0.0.1:44672 as auto-E907903E-03B4-1118-88B6-1E5A330EC68F (p2, c1, k60).
+1795033336: No will message specified.
+1795033336: Sending CONNACK to auto-E907903E-03B4-1118-88B6-1E5A330EC68F (0, 0)
+1795033336: Received PUBLISH from auto-E907903E-03B4-1118-88B6-1E5A330EC68F (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033336: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033336: Received DISCONNECT from auto-E907903E-03B4-1118-88B6-1E5A330EC68F
+1795033336: Client auto-E907903E-03B4-1118-88B6-1E5A330EC68F disconnected.
+1795033337: New connection from 127.0.0.1:44684 on port 1883.
+1795033337: New client connected from 127.0.0.1:44684 as auto-D6C30C26-4109-5956-681C-18A73A614ED4 (p2, c1, k60).
+1795033337: No will message specified.
+1795033337: Sending CONNACK to auto-D6C30C26-4109-5956-681C-18A73A614ED4 (0, 0)
+1795033337: Received PUBLISH from auto-D6C30C26-4109-5956-681C-18A73A614ED4 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033337: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033337: Received DISCONNECT from auto-D6C30C26-4109-5956-681C-18A73A614ED4
+1795033337: Client auto-D6C30C26-4109-5956-681C-18A73A614ED4 disconnected.
+1795033338: New connection from 127.0.0.1:44688 on port 1883.
+1795033338: New client connected from 127.0.0.1:44688 as auto-E5B19608-1A45-C362-B9A7-70F8229FCFDD (p2, c1, k60).
+1795033338: No will message specified.
+1795033338: Sending CONNACK to auto-E5B19608-1A45-C362-B9A7-70F8229FCFDD (0, 0)
+1795033338: Received PUBLISH from auto-E5B19608-1A45-C362-B9A7-70F8229FCFDD (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033338: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033338: Received DISCONNECT from auto-E5B19608-1A45-C362-B9A7-70F8229FCFDD
+1795033338: Client auto-E5B19608-1A45-C362-B9A7-70F8229FCFDD disconnected.
+1795033339: New connection from 127.0.0.1:44696 on port 1883.
+1795033339: New client connected from 127.0.0.1:44696 as auto-6CCBC389-8862-C679-8678-EFFD503A2493 (p2, c1, k60).
+1795033339: No will message specified.
+1795033339: Sending CONNACK to auto-6CCBC389-8862-C679-8678-EFFD503A2493 (0, 0)
+1795033339: Received PUBLISH from auto-6CCBC389-8862-C679-8678-EFFD503A2493 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033339: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033339: Received DISCONNECT from auto-6CCBC389-8862-C679-8678-EFFD503A2493
+1795033339: Client auto-6CCBC389-8862-C679-8678-EFFD503A2493 disconnected.
+1795033340: New connection from 127.0.0.1:44702 on port 1883.
+1795033340: New client connected from 127.0.0.1:44702 as auto-0A976206-04B1-7982-6AC4-4E98AAA7448E (p2, c1, k60).
+1795033340: No will message specified.
+1795033340: Sending CONNACK to auto-0A976206-04B1-7982-6AC4-4E98AAA7448E (0, 0)
+1795033340: Received PUBLISH from auto-0A976206-04B1-7982-6AC4-4E98AAA7448E (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033340: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033340: Received DISCONNECT from auto-0A976206-04B1-7982-6AC4-4E98AAA7448E
+1795033340: Client auto-0A976206-04B1-7982-6AC4-4E98AAA7448E disconnected.
+1795033341: New connection from 127.0.0.1:44712 on port 1883.
+1795033341: New client connected from 127.0.0.1:44712 as auto-6C5B3AAD-DFD2-0631-53F8-6362ABABCE8C (p2, c1, k60).
+1795033341: No will message specified.
+1795033341: Sending CONNACK to auto-6C5B3AAD-DFD2-0631-53F8-6362ABABCE8C (0, 0)
+1795033341: Received PUBLISH from auto-6C5B3AAD-DFD2-0631-53F8-6362ABABCE8C (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033341: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033341: Received DISCONNECT from auto-6C5B3AAD-DFD2-0631-53F8-6362ABABCE8C
+1795033341: Client auto-6C5B3AAD-DFD2-0631-53F8-6362ABABCE8C disconnected.
+1795033341: New connection from 127.0.0.1:44714 on port 1883.
+1795033341: New client connected from 127.0.0.1:44714 as auto-CBA9CF69-0F34-4E6C-9739-C96870F73265 (p2, c1, k60).
+1795033341: No will message specified.
+1795033341: Sending CONNACK to auto-CBA9CF69-0F34-4E6C-9739-C96870F73265 (0, 0)
+1795033341: Received PUBLISH from auto-CBA9CF69-0F34-4E6C-9739-C96870F73265 (d0, q0, r0, m0, 'building/floor2/valve/03', ... (4 bytes))
+1795033341: Sending PUBLISH to auto-A502891D-8B60-C8FF-D066-B049D5523B5F (d0, q0, r0, m0, 'building/floor2/valve/03', ... (4 bytes))
+1795033341: Received DISCONNECT from auto-CBA9CF69-0F34-4E6C-9739-C96870F73265
+1795033341: Client auto-CBA9CF69-0F34-4E6C-9739-C96870F73265 disconnected.
+1795033342: New connection from 127.0.0.1:44716 on port 1883.
+1795033342: New client connected from 127.0.0.1:44716 as auto-176262D5-3414-6CEF-10BD-4732A14C19F7 (p2, c1, k60).
+1795033342: No will message specified.
+1795033342: Sending CONNACK to auto-176262D5-3414-6CEF-10BD-4732A14C19F7 (0, 0)
+1795033342: Received PUBLISH from auto-176262D5-3414-6CEF-10BD-4732A14C19F7 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033342: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033342: Received DISCONNECT from auto-176262D5-3414-6CEF-10BD-4732A14C19F7
+1795033342: Client auto-176262D5-3414-6CEF-10BD-4732A14C19F7 disconnected.
+1795033343: New connection from 127.0.0.1:44728 on port 1883.
+1795033343: New client connected from 127.0.0.1:44728 as auto-BDF33EAB-7C74-C71E-4909-10B148378EF8 (p2, c1, k60).
+1795033343: No will message specified.
+1795033343: Sending CONNACK to auto-BDF33EAB-7C74-C71E-4909-10B148378EF8 (0, 0)
+1795033343: Received PUBLISH from auto-BDF33EAB-7C74-C71E-4909-10B148378EF8 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033343: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033343: Received DISCONNECT from auto-BDF33EAB-7C74-C71E-4909-10B148378EF8
+1795033343: Client auto-BDF33EAB-7C74-C71E-4909-10B148378EF8 disconnected.
+1795033344: New connection from 127.0.0.1:44742 on port 1883.
+1795033344: New client connected from 127.0.0.1:44742 as auto-C07FCD59-3257-828E-96AE-B4B5BB7FF26B (p2, c1, k60).
+1795033344: No will message specified.
+1795033344: Sending CONNACK to auto-C07FCD59-3257-828E-96AE-B4B5BB7FF26B (0, 0)
+1795033344: Received PUBLISH from auto-C07FCD59-3257-828E-96AE-B4B5BB7FF26B (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033344: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033344: Received DISCONNECT from auto-C07FCD59-3257-828E-96AE-B4B5BB7FF26B
+1795033344: Client auto-C07FCD59-3257-828E-96AE-B4B5BB7FF26B disconnected.
+1795033345: New connection from 127.0.0.1:36300 on port 1883.
+1795033345: New client connected from 127.0.0.1:36300 as auto-0383F6E8-9385-4DFA-2A70-F0D0E5D7DDF8 (p2, c1, k60).
+1795033345: No will message specified.
+1795033345: Sending CONNACK to auto-0383F6E8-9385-4DFA-2A70-F0D0E5D7DDF8 (0, 0)
+1795033345: Received PUBLISH from auto-0383F6E8-9385-4DFA-2A70-F0D0E5D7DDF8 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033345: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033345: Received DISCONNECT from auto-0383F6E8-9385-4DFA-2A70-F0D0E5D7DDF8
+1795033345: Client auto-0383F6E8-9385-4DFA-2A70-F0D0E5D7DDF8 disconnected.
+1795033346: New connection from 127.0.0.1:36312 on port 1883.
+1795033346: New client connected from 127.0.0.1:36312 as auto-376635B1-D10D-CE87-E817-8447729D7CA1 (p2, c1, k60).
+1795033346: No will message specified.
+1795033346: Sending CONNACK to auto-376635B1-D10D-CE87-E817-8447729D7CA1 (0, 0)
+1795033346: Received PUBLISH from auto-376635B1-D10D-CE87-E817-8447729D7CA1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033346: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033346: Received DISCONNECT from auto-376635B1-D10D-CE87-E817-8447729D7CA1
+1795033346: Client auto-376635B1-D10D-CE87-E817-8447729D7CA1 disconnected.
+1795033347: New connection from 127.0.0.1:36320 on port 1883.
+1795033347: New client connected from 127.0.0.1:36320 as auto-216C3EB5-351D-8783-834B-18FA781F3691 (p2, c1, k60).
+1795033347: No will message specified.
+1795033347: Sending CONNACK to auto-216C3EB5-351D-8783-834B-18FA781F3691 (0, 0)
+1795033347: Received PUBLISH from auto-216C3EB5-351D-8783-834B-18FA781F3691 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033347: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033347: Received DISCONNECT from auto-216C3EB5-351D-8783-834B-18FA781F3691
+1795033347: Client auto-216C3EB5-351D-8783-834B-18FA781F3691 disconnected.
+1795033348: New connection from 127.0.0.1:36334 on port 1883.
+1795033348: New client connected from 127.0.0.1:36334 as auto-4474AAD9-9CC7-D9CC-2640-9D8B8A988CC6 (p2, c1, k60).
+1795033348: No will message specified.
+1795033348: Sending CONNACK to auto-4474AAD9-9CC7-D9CC-2640-9D8B8A988CC6 (0, 0)
+1795033348: Received PUBLISH from auto-4474AAD9-9CC7-D9CC-2640-9D8B8A988CC6 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033348: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033348: Received DISCONNECT from auto-4474AAD9-9CC7-D9CC-2640-9D8B8A988CC6
+1795033348: Client auto-4474AAD9-9CC7-D9CC-2640-9D8B8A988CC6 disconnected.
+1795033349: New connection from 127.0.0.1:36338 on port 1883.
+1795033349: New client connected from 127.0.0.1:36338 as auto-D22326ED-0E41-C0A0-D6CD-0F419A069E0F (p2, c1, k60).
+1795033349: No will message specified.
+1795033349: Sending CONNACK to auto-D22326ED-0E41-C0A0-D6CD-0F419A069E0F (0, 0)
+1795033349: Received PUBLISH from auto-D22326ED-0E41-C0A0-D6CD-0F419A069E0F (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033349: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033349: Received DISCONNECT from auto-D22326ED-0E41-C0A0-D6CD-0F419A069E0F
+1795033349: Client auto-D22326ED-0E41-C0A0-D6CD-0F419A069E0F disconnected.
+1795033350: New connection from 127.0.0.1:36340 on port 1883.
+1795033350: New client connected from 127.0.0.1:36340 as auto-41D5377A-4765-FE4D-53B2-78D50560929D (p2, c1, k60).
+1795033350: No will message specified.
+1795033350: Sending CONNACK to auto-41D5377A-4765-FE4D-53B2-78D50560929D (0, 0)
+1795033350: Received PUBLISH from auto-41D5377A-4765-FE4D-53B2-78D50560929D (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033350: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033350: Received DISCONNECT from auto-41D5377A-4765-FE4D-53B2-78D50560929D
+1795033350: Client auto-41D5377A-4765-FE4D-53B2-78D50560929D disconnected.
+1795033351: New connection from 127.0.0.1:36350 on port 1883.
+1795033351: New client connected from 127.0.0.1:36350 as auto-9931330D-50C5-F000-D2B6-C7D2155F995D (p2, c1, k60).
+1795033351: No will message specified.
+1795033351: Sending CONNACK to auto-9931330D-50C5-F000-D2B6-C7D2155F995D (0, 0)
+1795033351: Received PUBLISH from auto-9931330D-50C5-F000-D2B6-C7D2155F995D (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033351: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033351: Received DISCONNECT from auto-9931330D-50C5-F000-D2B6-C7D2155F995D
+1795033351: Client auto-9931330D-50C5-F000-D2B6-C7D2155F995D disconnected.
+1795033352: New connection from 127.0.0.1:36360 on port 1883.
+1795033352: New client connected from 127.0.0.1:36360 as auto-DF2DC3E6-9780-13D2-552A-04A95AA50EF7 (p2, c1, k60).
+1795033352: No will message specified.
+1795033352: Sending CONNACK to auto-DF2DC3E6-9780-13D2-552A-04A95AA50EF7 (0, 0)
+1795033352: Received PUBLISH from auto-DF2DC3E6-9780-13D2-552A-04A95AA50EF7 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033352: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033352: Received DISCONNECT from auto-DF2DC3E6-9780-13D2-552A-04A95AA50EF7
+1795033352: Client auto-DF2DC3E6-9780-13D2-552A-04A95AA50EF7 disconnected.
+1795033353: New connection from 127.0.0.1:36374 on port 1883.
+1795033353: New client connected from 127.0.0.1:36374 as auto-32D24445-9FAC-591D-56B0-D4F5A4CF5F95 (p2, c1, k60).
+1795033353: No will message specified.
+1795033353: Sending CONNACK to auto-32D24445-9FAC-591D-56B0-D4F5A4CF5F95 (0, 0)
+1795033353: Received PUBLISH from auto-32D24445-9FAC-591D-56B0-D4F5A4CF5F95 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033353: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033353: Received DISCONNECT from auto-32D24445-9FAC-591D-56B0-D4F5A4CF5F95
+1795033353: Client auto-32D24445-9FAC-591D-56B0-D4F5A4CF5F95 disconnected.
+1795033354: New connection from 127.0.0.1:36386 on port 1883.
+1795033354: New client connected from 127.0.0.1:36386 as auto-8AD7DD27-BB14-B12A-8008-0CA992A6641D (p2, c1, k60).
+1795033354: No will message specified.
+1795033354: Sending CONNACK to auto-8AD7DD27-BB14-B12A-8008-0CA992A6641D (0, 0)
+1795033354: Received PUBLISH from auto-8AD7DD27-BB14-B12A-8008-0CA992A6641D (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033354: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033354: Received DISCONNECT from auto-8AD7DD27-BB14-B12A-8008-0CA992A6641D
+1795033354: Client auto-8AD7DD27-BB14-B12A-8008-0CA992A6641D disconnected.
+1795033355: New connection from 127.0.0.1:41246 on port 1883.
+1795033355: New client connected from 127.0.0.1:41246 as auto-1ADA87E8-5628-0800-B6D6-7757B149331C (p2, c1, k60).
+1795033355: No will message specified.
+1795033355: Sending CONNACK to auto-1ADA87E8-5628-0800-B6D6-7757B149331C (0, 0)
+1795033355: Received PUBLISH from auto-1ADA87E8-5628-0800-B6D6-7757B149331C (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033355: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033355: Received DISCONNECT from auto-1ADA87E8-5628-0800-B6D6-7757B149331C
+1795033355: Client auto-1ADA87E8-5628-0800-B6D6-7757B149331C disconnected.
+1795033356: New connection from 127.0.0.1:41250 on port 1883.
+1795033356: New client connected from 127.0.0.1:41250 as auto-DE83F206-26F9-0F5E-DB94-DFB69FC569DC (p2, c1, k60).
+1795033356: No will message specified.
+1795033356: Sending CONNACK to auto-DE83F206-26F9-0F5E-DB94-DFB69FC569DC (0, 0)
+1795033356: Received PUBLISH from auto-DE83F206-26F9-0F5E-DB94-DFB69FC569DC (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033356: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033356: Received DISCONNECT from auto-DE83F206-26F9-0F5E-DB94-DFB69FC569DC
+1795033356: Client auto-DE83F206-26F9-0F5E-DB94-DFB69FC569DC disconnected.
+1795033357: New connection from 127.0.0.1:41254 on port 1883.
+1795033357: New client connected from 127.0.0.1:41254 as auto-2F927B0D-E827-C86D-A9BA-1FCBCFA4E4A4 (p2, c1, k60).
+1795033357: No will message specified.
+1795033357: Sending CONNACK to auto-2F927B0D-E827-C86D-A9BA-1FCBCFA4E4A4 (0, 0)
+1795033357: Received PUBLISH from auto-2F927B0D-E827-C86D-A9BA-1FCBCFA4E4A4 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033357: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033357: Received DISCONNECT from auto-2F927B0D-E827-C86D-A9BA-1FCBCFA4E4A4
+1795033357: Client auto-2F927B0D-E827-C86D-A9BA-1FCBCFA4E4A4 disconnected.
+1795033358: New connection from 127.0.0.1:41264 on port 1883.
+1795033358: New client connected from 127.0.0.1:41264 as auto-1C77C0A3-6420-FD4D-C518-F688E1F6E5D5 (p2, c1, k60).
+1795033358: No will message specified.
+1795033358: Sending CONNACK to auto-1C77C0A3-6420-FD4D-C518-F688E1F6E5D5 (0, 0)
+1795033358: Received PUBLISH from auto-1C77C0A3-6420-FD4D-C518-F688E1F6E5D5 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033358: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033358: Received DISCONNECT from auto-1C77C0A3-6420-FD4D-C518-F688E1F6E5D5
+1795033358: Client auto-1C77C0A3-6420-FD4D-C518-F688E1F6E5D5 disconnected.
+1795033358: New connection from 127.0.0.1:41266 on port 1883.
+1795033358: New client connected from 127.0.0.1:41266 as auto-E5E09E18-64DB-81AD-2A46-7A2E9D69308A (p2, c1, k60).
+1795033358: No will message specified.
+1795033358: Sending CONNACK to auto-E5E09E18-64DB-81AD-2A46-7A2E9D69308A (0, 0)
+1795033358: Received PUBLISH from auto-E5E09E18-64DB-81AD-2A46-7A2E9D69308A (d0, q0, r0, m0, 'building/floor2/valve/03', ... (5 bytes))
+1795033358: Sending PUBLISH to auto-A502891D-8B60-C8FF-D066-B049D5523B5F (d0, q0, r0, m0, 'building/floor2/valve/03', ... (5 bytes))
+1795033358: Received DISCONNECT from auto-E5E09E18-64DB-81AD-2A46-7A2E9D69308A
+1795033358: Client auto-E5E09E18-64DB-81AD-2A46-7A2E9D69308A disconnected.
+1795033359: New connection from 127.0.0.1:41272 on port 1883.
+1795033359: New client connected from 127.0.0.1:41272 as auto-16116CF5-CBD8-B7EF-3C92-1E3A5ACA741D (p2, c1, k60).
+1795033359: No will message specified.
+1795033359: Sending CONNACK to auto-16116CF5-CBD8-B7EF-3C92-1E3A5ACA741D (0, 0)
+1795033359: Received PUBLISH from auto-16116CF5-CBD8-B7EF-3C92-1E3A5ACA741D (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033359: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033359: Received DISCONNECT from auto-16116CF5-CBD8-B7EF-3C92-1E3A5ACA741D
+1795033359: Client auto-16116CF5-CBD8-B7EF-3C92-1E3A5ACA741D disconnected.
+1795033360: New connection from 127.0.0.1:41274 on port 1883.
+1795033360: New client connected from 127.0.0.1:41274 as auto-F964C5E8-BE44-B40E-5865-DDE779ADC6FB (p2, c1, k60).
+1795033360: No will message specified.
+1795033360: Sending CONNACK to auto-F964C5E8-BE44-B40E-5865-DDE779ADC6FB (0, 0)
+1795033360: Received PUBLISH from auto-F964C5E8-BE44-B40E-5865-DDE779ADC6FB (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033360: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033360: Received DISCONNECT from auto-F964C5E8-BE44-B40E-5865-DDE779ADC6FB
+1795033360: Client auto-F964C5E8-BE44-B40E-5865-DDE779ADC6FB disconnected.
+1795033361: New connection from 127.0.0.1:41290 on port 1883.
+1795033361: New client connected from 127.0.0.1:41290 as auto-EAB66DA5-EFAE-998F-995D-CC3B5A4564EB (p2, c1, k60).
+1795033361: No will message specified.
+1795033361: Sending CONNACK to auto-EAB66DA5-EFAE-998F-995D-CC3B5A4564EB (0, 0)
+1795033361: Received PUBLISH from auto-EAB66DA5-EFAE-998F-995D-CC3B5A4564EB (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033361: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033361: Received DISCONNECT from auto-EAB66DA5-EFAE-998F-995D-CC3B5A4564EB
+1795033361: Client auto-EAB66DA5-EFAE-998F-995D-CC3B5A4564EB disconnected.
+1795033362: New connection from 127.0.0.1:41298 on port 1883.
+1795033362: New client connected from 127.0.0.1:41298 as auto-E70AB82E-C6EE-0AF5-2C67-F7D89A102694 (p2, c1, k60).
+1795033362: No will message specified.
+1795033362: Sending CONNACK to auto-E70AB82E-C6EE-0AF5-2C67-F7D89A102694 (0, 0)
+1795033362: Received PUBLISH from auto-E70AB82E-C6EE-0AF5-2C67-F7D89A102694 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033362: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033362: Received DISCONNECT from auto-E70AB82E-C6EE-0AF5-2C67-F7D89A102694
+1795033362: Client auto-E70AB82E-C6EE-0AF5-2C67-F7D89A102694 disconnected.
+1795033363: New connection from 127.0.0.1:41314 on port 1883.
+1795033363: New client connected from 127.0.0.1:41314 as auto-518ABE39-C048-CBD7-E6C3-C1C246DE791A (p2, c1, k60).
+1795033363: No will message specified.
+1795033363: Sending CONNACK to auto-518ABE39-C048-CBD7-E6C3-C1C246DE791A (0, 0)
+1795033363: Received PUBLISH from auto-518ABE39-C048-CBD7-E6C3-C1C246DE791A (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033363: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033363: Received DISCONNECT from auto-518ABE39-C048-CBD7-E6C3-C1C246DE791A
+1795033363: Client auto-518ABE39-C048-CBD7-E6C3-C1C246DE791A disconnected.
+1795033364: New connection from 127.0.0.1:41320 on port 1883.
+1795033364: New client connected from 127.0.0.1:41320 as auto-5661A0C5-59C5-4C6E-4060-E86355F567CD (p2, c1, k60).
+1795033364: No will message specified.
+1795033364: Sending CONNACK to auto-5661A0C5-59C5-4C6E-4060-E86355F567CD (0, 0)
+1795033364: Received PUBLISH from auto-5661A0C5-59C5-4C6E-4060-E86355F567CD (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033364: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033364: Received DISCONNECT from auto-5661A0C5-59C5-4C6E-4060-E86355F567CD
+1795033364: Client auto-5661A0C5-59C5-4C6E-4060-E86355F567CD disconnected.
+1795033365: New connection from 127.0.0.1:52230 on port 1883.
+1795033365: New client connected from 127.0.0.1:52230 as auto-545ACC63-03B6-2D80-2A48-919D0771A560 (p2, c1, k60).
+1795033365: No will message specified.
+1795033365: Sending CONNACK to auto-545ACC63-03B6-2D80-2A48-919D0771A560 (0, 0)
+1795033365: Received PUBLISH from auto-545ACC63-03B6-2D80-2A48-919D0771A560 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033365: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033365: Received DISCONNECT from auto-545ACC63-03B6-2D80-2A48-919D0771A560
+1795033365: Client auto-545ACC63-03B6-2D80-2A48-919D0771A560 disconnected.
+1795033366: New connection from 127.0.0.1:52244 on port 1883.
+1795033366: New client connected from 127.0.0.1:52244 as auto-5B854AAE-2032-A36B-CC8A-2A12BC71E356 (p2, c1, k60).
+1795033366: No will message specified.
+1795033366: Sending CONNACK to auto-5B854AAE-2032-A36B-CC8A-2A12BC71E356 (0, 0)
+1795033366: Received PUBLISH from auto-5B854AAE-2032-A36B-CC8A-2A12BC71E356 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033366: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033366: Received DISCONNECT from auto-5B854AAE-2032-A36B-CC8A-2A12BC71E356
+1795033366: Client auto-5B854AAE-2032-A36B-CC8A-2A12BC71E356 disconnected.
+1795033367: New connection from 127.0.0.1:52248 on port 1883.
+1795033367: New client connected from 127.0.0.1:52248 as auto-3229A808-A294-8FE1-20EC-2A673C795839 (p2, c1, k60).
+1795033367: No will message specified.
+1795033367: Sending CONNACK to auto-3229A808-A294-8FE1-20EC-2A673C795839 (0, 0)
+1795033367: Received PUBLISH from auto-3229A808-A294-8FE1-20EC-2A673C795839 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033367: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033367: Received DISCONNECT from auto-3229A808-A294-8FE1-20EC-2A673C795839
+1795033367: Client auto-3229A808-A294-8FE1-20EC-2A673C795839 disconnected.
+1795033368: New connection from 127.0.0.1:52262 on port 1883.
+1795033368: New client connected from 127.0.0.1:52262 as auto-B6604CC7-0CE1-7C62-DA20-69819B0D0F68 (p2, c1, k60).
+1795033368: No will message specified.
+1795033368: Sending CONNACK to auto-B6604CC7-0CE1-7C62-DA20-69819B0D0F68 (0, 0)
+1795033368: Received PUBLISH from auto-B6604CC7-0CE1-7C62-DA20-69819B0D0F68 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033368: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033368: Received DISCONNECT from auto-B6604CC7-0CE1-7C62-DA20-69819B0D0F68
+1795033368: Client auto-B6604CC7-0CE1-7C62-DA20-69819B0D0F68 disconnected.
+1795033369: New connection from 127.0.0.1:52266 on port 1883.
+1795033369: New client connected from 127.0.0.1:52266 as auto-255F28EB-6A23-564F-6ED3-320274F412F3 (p2, c1, k60).
+1795033369: No will message specified.
+1795033369: Sending CONNACK to auto-255F28EB-6A23-564F-6ED3-320274F412F3 (0, 0)
+1795033369: Received PUBLISH from auto-255F28EB-6A23-564F-6ED3-320274F412F3 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033369: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033369: Received DISCONNECT from auto-255F28EB-6A23-564F-6ED3-320274F412F3
+1795033369: Client auto-255F28EB-6A23-564F-6ED3-320274F412F3 disconnected.
+1795033370: New connection from 127.0.0.1:52282 on port 1883.
+1795033370: New client connected from 127.0.0.1:52282 as auto-F7D1EA80-9396-66B8-34A6-7A900C754D3E (p2, c1, k60).
+1795033370: No will message specified.
+1795033370: Sending CONNACK to auto-F7D1EA80-9396-66B8-34A6-7A900C754D3E (0, 0)
+1795033370: Received PUBLISH from auto-F7D1EA80-9396-66B8-34A6-7A900C754D3E (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033370: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033370: Received DISCONNECT from auto-F7D1EA80-9396-66B8-34A6-7A900C754D3E
+1795033370: Client auto-F7D1EA80-9396-66B8-34A6-7A900C754D3E disconnected.
+1795033371: New connection from 127.0.0.1:52296 on port 1883.
+1795033371: New client connected from 127.0.0.1:52296 as auto-0AD05BA3-B384-8241-8064-8291855FA5AF (p2, c1, k60).
+1795033371: No will message specified.
+1795033371: Sending CONNACK to auto-0AD05BA3-B384-8241-8064-8291855FA5AF (0, 0)
+1795033371: Received PUBLISH from auto-0AD05BA3-B384-8241-8064-8291855FA5AF (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033371: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033371: Received DISCONNECT from auto-0AD05BA3-B384-8241-8064-8291855FA5AF
+1795033371: Client auto-0AD05BA3-B384-8241-8064-8291855FA5AF disconnected.
+1795033372: New connection from 127.0.0.1:52312 on port 1883.
+1795033372: New client connected from 127.0.0.1:52312 as auto-55C60801-3BA6-02A0-0C25-4B298D4242F6 (p2, c1, k60).
+1795033372: No will message specified.
+1795033372: Sending CONNACK to auto-55C60801-3BA6-02A0-0C25-4B298D4242F6 (0, 0)
+1795033372: Received PUBLISH from auto-55C60801-3BA6-02A0-0C25-4B298D4242F6 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033372: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033372: Received DISCONNECT from auto-55C60801-3BA6-02A0-0C25-4B298D4242F6
+1795033372: Client auto-55C60801-3BA6-02A0-0C25-4B298D4242F6 disconnected.
+1795033373: New connection from 127.0.0.1:52314 on port 1883.
+1795033373: New client connected from 127.0.0.1:52314 as auto-CA97FAB8-DA50-8D76-2665-509C9F3923C4 (p2, c1, k60).
+1795033373: No will message specified.
+1795033373: Sending CONNACK to auto-CA97FAB8-DA50-8D76-2665-509C9F3923C4 (0, 0)
+1795033373: Received PUBLISH from auto-CA97FAB8-DA50-8D76-2665-509C9F3923C4 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033373: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033373: Received DISCONNECT from auto-CA97FAB8-DA50-8D76-2665-509C9F3923C4
+1795033373: Client auto-CA97FAB8-DA50-8D76-2665-509C9F3923C4 disconnected.
+1795033374: New connection from 127.0.0.1:52324 on port 1883.
+1795033374: New client connected from 127.0.0.1:52324 as auto-44770B81-8210-20D6-DBB2-72B889EC4253 (p2, c1, k60).
+1795033374: No will message specified.
+1795033374: Sending CONNACK to auto-44770B81-8210-20D6-DBB2-72B889EC4253 (0, 0)
+1795033374: Received PUBLISH from auto-44770B81-8210-20D6-DBB2-72B889EC4253 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033374: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033374: Received DISCONNECT from auto-44770B81-8210-20D6-DBB2-72B889EC4253
+1795033374: Client auto-44770B81-8210-20D6-DBB2-72B889EC4253 disconnected.
+1795033375: New connection from 127.0.0.1:34758 on port 1883.
+1795033375: New client connected from 127.0.0.1:34758 as auto-109A6CDC-836F-837E-51B6-70D8A55621E0 (p2, c1, k60).
+1795033375: No will message specified.
+1795033375: Sending CONNACK to auto-109A6CDC-836F-837E-51B6-70D8A55621E0 (0, 0)
+1795033375: Received PUBLISH from auto-109A6CDC-836F-837E-51B6-70D8A55621E0 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033375: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033375: Received DISCONNECT from auto-109A6CDC-836F-837E-51B6-70D8A55621E0
+1795033375: Client auto-109A6CDC-836F-837E-51B6-70D8A55621E0 disconnected.
+1795033376: New connection from 127.0.0.1:34772 on port 1883.
+1795033376: New client connected from 127.0.0.1:34772 as auto-D1F52F93-2F26-0424-6070-E9875D463008 (p2, c1, k60).
+1795033376: No will message specified.
+1795033376: Sending CONNACK to auto-D1F52F93-2F26-0424-6070-E9875D463008 (0, 0)
+1795033376: Received PUBLISH from auto-D1F52F93-2F26-0424-6070-E9875D463008 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033376: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033376: Received DISCONNECT from auto-D1F52F93-2F26-0424-6070-E9875D463008
+1795033376: Client auto-D1F52F93-2F26-0424-6070-E9875D463008 disconnected.
+1795033377: New connection from 127.0.0.1:34778 on port 1883.
+1795033377: New client connected from 127.0.0.1:34778 as auto-8A82FF15-A4AD-1913-6EEE-45BD2908F11F (p2, c1, k60).
+1795033377: No will message specified.
+1795033377: Sending CONNACK to auto-8A82FF15-A4AD-1913-6EEE-45BD2908F11F (0, 0)
+1795033377: Received PUBLISH from auto-8A82FF15-A4AD-1913-6EEE-45BD2908F11F (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033377: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033377: Received DISCONNECT from auto-8A82FF15-A4AD-1913-6EEE-45BD2908F11F
+1795033377: Client auto-8A82FF15-A4AD-1913-6EEE-45BD2908F11F disconnected.
+1795033378: New connection from 127.0.0.1:34792 on port 1883.
+1795033378: New client connected from 127.0.0.1:34792 as auto-74146F6F-6EBE-A597-D8BF-8F516C4CD885 (p2, c1, k60).
+1795033378: No will message specified.
+1795033378: Sending CONNACK to auto-74146F6F-6EBE-A597-D8BF-8F516C4CD885 (0, 0)
+1795033378: Received PUBLISH from auto-74146F6F-6EBE-A597-D8BF-8F516C4CD885 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033378: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033378: Received DISCONNECT from auto-74146F6F-6EBE-A597-D8BF-8F516C4CD885
+1795033378: Client auto-74146F6F-6EBE-A597-D8BF-8F516C4CD885 disconnected.
+1795033379: New connection from 127.0.0.1:34800 on port 1883.
+1795033379: New client connected from 127.0.0.1:34800 as auto-96C2C116-708E-0A92-E2C4-1CFA843D98D5 (p2, c1, k60).
+1795033379: No will message specified.
+1795033379: Sending CONNACK to auto-96C2C116-708E-0A92-E2C4-1CFA843D98D5 (0, 0)
+1795033379: Received PUBLISH from auto-96C2C116-708E-0A92-E2C4-1CFA843D98D5 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033379: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033379: Received DISCONNECT from auto-96C2C116-708E-0A92-E2C4-1CFA843D98D5
+1795033379: Client auto-96C2C116-708E-0A92-E2C4-1CFA843D98D5 disconnected.
+1795033379: New connection from 127.0.0.1:34810 on port 1883.
+1795033379: New client connected from 127.0.0.1:34810 as auto-08994CA6-F385-BA52-8781-9F62E1D50FF7 (p2, c1, k60).
+1795033379: No will message specified.
+1795033379: Sending CONNACK to auto-08994CA6-F385-BA52-8781-9F62E1D50FF7 (0, 0)
+1795033379: Received PUBLISH from auto-08994CA6-F385-BA52-8781-9F62E1D50FF7 (d0, q0, r0, m0, 'building/floor2/valve/03', ... (4 bytes))
+1795033379: Sending PUBLISH to auto-A502891D-8B60-C8FF-D066-B049D5523B5F (d0, q0, r0, m0, 'building/floor2/valve/03', ... (4 bytes))
+1795033379: Received DISCONNECT from auto-08994CA6-F385-BA52-8781-9F62E1D50FF7
+1795033379: Client auto-08994CA6-F385-BA52-8781-9F62E1D50FF7 disconnected.
+1795033380: New connection from 127.0.0.1:34812 on port 1883.
+1795033380: New client connected from 127.0.0.1:34812 as auto-D886A700-74F5-A925-1CA0-71F4340858F3 (p2, c1, k60).
+1795033380: No will message specified.
+1795033380: Sending CONNACK to auto-D886A700-74F5-A925-1CA0-71F4340858F3 (0, 0)
+1795033380: Received PUBLISH from auto-D886A700-74F5-A925-1CA0-71F4340858F3 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033380: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033380: Received DISCONNECT from auto-D886A700-74F5-A925-1CA0-71F4340858F3
+1795033380: Client auto-D886A700-74F5-A925-1CA0-71F4340858F3 disconnected.
+1795033381: New connection from 127.0.0.1:34820 on port 1883.
+1795033381: New client connected from 127.0.0.1:34820 as auto-876DA5FE-5FF2-C77B-FE04-587E6CC726DD (p2, c1, k60).
+1795033381: No will message specified.
+1795033381: Sending CONNACK to auto-876DA5FE-5FF2-C77B-FE04-587E6CC726DD (0, 0)
+1795033381: Received PUBLISH from auto-876DA5FE-5FF2-C77B-FE04-587E6CC726DD (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033381: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033381: Received DISCONNECT from auto-876DA5FE-5FF2-C77B-FE04-587E6CC726DD
+1795033381: Client auto-876DA5FE-5FF2-C77B-FE04-587E6CC726DD disconnected.
+1795033382: New connection from 127.0.0.1:34824 on port 1883.
+1795033382: New client connected from 127.0.0.1:34824 as auto-9C7A8CBD-ECF2-0688-9F9C-67A22257B836 (p2, c1, k60).
+1795033382: No will message specified.
+1795033382: Sending CONNACK to auto-9C7A8CBD-ECF2-0688-9F9C-67A22257B836 (0, 0)
+1795033382: Received PUBLISH from auto-9C7A8CBD-ECF2-0688-9F9C-67A22257B836 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033382: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033382: Received DISCONNECT from auto-9C7A8CBD-ECF2-0688-9F9C-67A22257B836
+1795033382: Client auto-9C7A8CBD-ECF2-0688-9F9C-67A22257B836 disconnected.
+1795033383: New connection from 127.0.0.1:34832 on port 1883.
+1795033383: New client connected from 127.0.0.1:34832 as auto-74A763D3-EDF2-FBF1-90EA-A8F2BA41158A (p2, c1, k60).
+1795033383: No will message specified.
+1795033383: Sending CONNACK to auto-74A763D3-EDF2-FBF1-90EA-A8F2BA41158A (0, 0)
+1795033383: Received PUBLISH from auto-74A763D3-EDF2-FBF1-90EA-A8F2BA41158A (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033383: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033383: Received DISCONNECT from auto-74A763D3-EDF2-FBF1-90EA-A8F2BA41158A
+1795033383: Client auto-74A763D3-EDF2-FBF1-90EA-A8F2BA41158A disconnected.
+1795033384: New connection from 127.0.0.1:34838 on port 1883.
+1795033384: New client connected from 127.0.0.1:34838 as auto-47C244E7-A442-5275-988F-A970F45F0817 (p2, c1, k60).
+1795033384: No will message specified.
+1795033384: Sending CONNACK to auto-47C244E7-A442-5275-988F-A970F45F0817 (0, 0)
+1795033384: Received PUBLISH from auto-47C244E7-A442-5275-988F-A970F45F0817 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033384: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033384: Received DISCONNECT from auto-47C244E7-A442-5275-988F-A970F45F0817
+1795033384: Client auto-47C244E7-A442-5275-988F-A970F45F0817 disconnected.
+1795033385: New connection from 127.0.0.1:35558 on port 1883.
+1795033385: New client connected from 127.0.0.1:35558 as auto-378AD2FD-A5AA-521B-43B2-C57C36BB90C6 (p2, c1, k60).
+1795033385: No will message specified.
+1795033385: Sending CONNACK to auto-378AD2FD-A5AA-521B-43B2-C57C36BB90C6 (0, 0)
+1795033385: Received PUBLISH from auto-378AD2FD-A5AA-521B-43B2-C57C36BB90C6 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033385: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033385: Received DISCONNECT from auto-378AD2FD-A5AA-521B-43B2-C57C36BB90C6
+1795033385: Client auto-378AD2FD-A5AA-521B-43B2-C57C36BB90C6 disconnected.
+1795033386: New connection from 127.0.0.1:35560 on port 1883.
+1795033386: New client connected from 127.0.0.1:35560 as auto-51F7B21B-F4BB-1BB0-ECA9-F27801F23B47 (p2, c1, k60).
+1795033386: No will message specified.
+1795033386: Sending CONNACK to auto-51F7B21B-F4BB-1BB0-ECA9-F27801F23B47 (0, 0)
+1795033386: Received PUBLISH from auto-51F7B21B-F4BB-1BB0-ECA9-F27801F23B47 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033386: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033386: Received DISCONNECT from auto-51F7B21B-F4BB-1BB0-ECA9-F27801F23B47
+1795033386: Client auto-51F7B21B-F4BB-1BB0-ECA9-F27801F23B47 disconnected.
+1795033387: New connection from 127.0.0.1:35564 on port 1883.
+1795033387: New client connected from 127.0.0.1:35564 as auto-CDC088F0-5215-A824-7038-5B7FADB5753E (p2, c1, k60).
+1795033387: No will message specified.
+1795033387: Sending CONNACK to auto-CDC088F0-5215-A824-7038-5B7FADB5753E (0, 0)
+1795033387: Received PUBLISH from auto-CDC088F0-5215-A824-7038-5B7FADB5753E (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033387: Sending PUBLISH to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 (d0, q0, r0, m0, 'building/floor2/temp/07', ... (3 bytes))
+1795033387: Received DISCONNECT from auto-CDC088F0-5215-A824-7038-5B7FADB5753E
+1795033387: Client auto-CDC088F0-5215-A824-7038-5B7FADB5753E disconnected.
+1795033388: Received PINGREQ from auto-A502891D-8B60-C8FF-D066-B049D5523B5F
+1795033388: Sending PINGRESP to auto-A502891D-8B60-C8FF-D066-B049D5523B5F
+1795033394: Received PINGREQ from auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1
+1795033394: Sending PINGRESP to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1
+1795033448: Received PINGREQ from auto-A502891D-8B60-C8FF-D066-B049D5523B5F
+1795033448: Sending PINGRESP to auto-A502891D-8B60-C8FF-D066-B049D5523B5F
+1795033454: Received PINGREQ from auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1
+1795033454: Sending PINGRESP to auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1
+1795033455: Received DISCONNECT from auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1
+1795033455: Client auto-CEA16DD7-46D2-D75E-9AFF-EA6A6B7A1BF1 disconnected.
+1795033462: Received DISCONNECT from auto-A502891D-8B60-C8FF-D066-B049D5523B5F
+1795033462: Client auto-A502891D-8B60-C8FF-D066-B049D5523B5F disconnected.
+^C1795033463: mosquitto version 2.0.11 terminating

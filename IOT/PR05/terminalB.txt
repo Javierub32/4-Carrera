@@ -1,0 +1,6 @@
+javierub@DESKTOP-CHBPSS9$ mosquitto_sub -h localhost -t building/floor2/valve/03 -v
+building/floor2/valve/03 open
+building/floor2/valve/03 close
+building/floor2/valve/03 open
+building/floor2/valve/03 close
+building/floor2/valve/03 open

@@ -1,0 +1,63 @@
+STAGE 1:
+
+Numbers that I observed:
+
+Readings printed on terminal C: 100.
+Commands printed in terminal B: 5.
+
+
+Output of terminal B:
+
+javierub@DESKTOP-CHBPSS9$ mosquitto_sub -h localhost -t building/floor2/valve/03 -v
+building/floor2/valve/03 open
+building/floor2/valve/03 close
+building/floor2/valve/03 open
+building/floor2/valve/03 close
+building/floor2/valve/03 open
+
+
+Lines of terminal C where the valve changed:
+
+read 200, the valve is closed
+   the valve has been opened
+read 216, the valve is open
+   the valve has been closed
+read 202, the valve is closed
+   the valve has been opened
+read 216, the valve is open
+   the valve has been closed
+read 200, the valve is closed
+   the valve has been opened
+
+
+
+STAGE 2:
+
+Readings printed on the terminal C: 100.
+Commands printed in the terminal B: 11.
+
+The number of commands printed in this stage is bigger because the range where the thermostat could 
+keep the last operation (open or close) was deleted, so the valve was opened or closed at the minimal
+change of the temperature. 
+If a real thermostat changed the valve like this one, it might wear out the valve and decrease its useful life.
+
+
+
+STAGE 3:
+
+First experiment: Stop the thermostat with Ctrl-C while the sensor is still publishing.
+
+The thermostat stop receiving the sensors messages, so the valve didn't change its value. But when I 
+restart it, the thermostat continued receiving the messages and changed the valve correctly.
+
+
+Second experiment: Restart it and instead stop the broker.
+
+The sensor throws errors when trying to publish messages and the thermostat doesn't receive any.
+As the broker was stopped, the commands publish and subscribe doesn't work.
+
+
+Third experiment: Restart everything and instead stop only the subscriber of terminal B.
+
+I can't see in one terminal only the messages that were thrown when the valve changes, but the program 
+works correctly.
