@@ -1,0 +1,37 @@
+[project]
+name = "monedero"
+version = "0.1.0"
+description = "UMA Sport · servicio monedero"
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi>=0.115",
+    "uvicorn[standard]>=0.32",
+    "pydantic-settings>=2.6",
+    "faststream[rabbit]>=0.7",
+    "sqlalchemy[asyncio]>=2.0.36",
+    "asyncpg>=0.30",
+    "alembic>=1.14",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+    "pytest-asyncio>=0.24",
+    "httpx2",
+    "testcontainers[postgres]>=4.15",
+    "ruff>=0.14",
+]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+
+[tool.ruff]
+line-length = 110
+target-version = "py313"
+
+[tool.ruff.lint]
+# pycodestyle, pyflakes, isort, pyupgrade, bugbear y simplificaciones
+select = ["E", "F", "I", "UP", "B", "SIM"]
+# B008: FastAPI usa llamadas en los valores por defecto (Depends, Header...)
+ignore = ["B008"]
